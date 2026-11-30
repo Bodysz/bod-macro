@@ -1,5 +1,5 @@
 {
-  "version": "6.2.4",
-  "url": "https://gist.githubusercontent.com/Bodysz/d149efc7cc2fbdfd820f0eb0bcb85d75/raw/80bf490c91bd89a0e040ea57055b355f0be9ae6f/Arctantique%20v6.2.4.zip",
-  "notes": "Français\n\n• Auto Craft reprend le trajet vers Stella après le respawn au clavier. Les clics Collection et Exit de l’Auto Fish ne font plus partie de ce départ.\n\nEnglish\n\n• Auto Craft starts the route to Stella after a keyboard-only respawn. The Auto Fish Collection and Exit clicks are skipped."
+  "version": "6.2.6",
+  "url": "https://gist.githubusercontent.com/Bodysz/d149efc7cc2fbdfd820f0eb0bcb85d75/raw/59f820dbab2a28532b8f7e6e67e8220ecad17e06/Arctantique%20v6.2.6.zip",
+  "notes": "Français\n\n6.2.6\n• Les gants gauche et droit du suivi d’aura peuvent être sélectionnés manuellement ou détectés à l’écran.\n• L’overlay suit le Roblox ciblé. Une fenêtre placée devant le jeu peut le recouvrir.\n\n6.2.5\n• Le calcul global compte les cycles Mana Surge à partir du total de rolls et distingue les rolls normaux des rolls à ×14 dans l’estimation globale.\n• Le cycle Mana Surge tient compte des rolls à ×14 dans l’estimation globale.\n\nEnglish\n\n6.2.6\n• Aura tracking gear can be selected for each hand or detected on screen.\n• The overlay stays on the selected Roblox window. Windows in front of the game can cover it.\n\n6.2.5\n• The lifetime estimate counts Mana Surge cycles from the total roll count and accounts for normal and ×14 rolls separately in the lifetime estimate.\n• The Mana Surge cycle accounts for ×14 rolls in the lifetime estimate."
 }
