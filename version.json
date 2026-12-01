@@ -1,5 +1,5 @@
 {
-  "version": "6.2.8",
-  "url": "https://gist.githubusercontent.com/Bodysz/7223f27c1d89b926fd5829ca40e1c15a/raw/e4b5ffc3fa051ac2de88bc6d07a5525f60626452/Arctantique%20v6.2.8.zip",
-  "notes": ""
+  "version": "6.2.9",
+  "url": "https://gist.githubusercontent.com/Bodysz/01dd28ea6019f202bf2e8dba36b2d9a2/raw/5260c190f38bb6248b21cba5df5036ca6c9c3a37/Arctantique%20v6.2.9.zip",
+  "notes": "Français\n\n• L’Auto-Snipe lit le journal de la fenêtre Roblox qu’il contrôle et confirme les changements de biome avant de quitter.\n• Un chargement ou un délai de lecture des journaux ne fait plus quitter un serveur valide.\n• L’Auto Fish calcule ses repères à partir de la fenêtre Roblox visée et suit son écran. Les repères manuels restent accessibles dans un menu dédié.\n• L’option qui garde la détection pendant l’Auto-Snipe permet aussi de pêcher sur le compte de la détection pendant que l’autre compte fabrique des potions. La pêche termine son trajet avant chaque changement de serveur puis reprend après la connexion.\n\nEnglish\n\n• Auto-Snipe reads the log from the Roblox window it controls and confirms biome changes before leaving.\n• Loading screens and delays in reading the log no longer cause Auto-Snipe to leave a valid server.\n• Auto Fish calculates its calibration points from the selected Roblox window and follows it between monitors. Manual points are available in their own section.\n• Keeping detection on during Auto-Snipe also lets the detection account fish while the other account crafts potions. Fishing finishes its current route before each server switch and resumes after the connection."
 }
