@@ -1,5 +1,5 @@
 {
   "version": "6.3.3",
-  "url": "https://gist.githubusercontent.com/Bodysz/92e8d37d0d5c737d346ac13470df79d1/raw/e849b6230ab6d6783f09ff229738efaf69d9978d/Arctantique%20v6.3.3.zip",
+  "url": "https://gist.githubusercontent.com/Bodysz/efe1759041155add12fa384a36962b41/raw/b67b03a4edf0c1204e759384b71a82a345d52a4b/Arctantique%20v6.3.3.zip",
   "notes": "Français\n\n• Nouveau raccourci F8 pour arrêter l’Auto-Snipe avec son Auto Fish et son Auto Craft. Il se change dans les Paramètres.\n• Décocher l’Auto Fish de l’Auto-Snipe l’arrête tout de suite, au lieu d’attendre le serveur suivant. L’Auto Craft, s’il reste coché, continue seul.\n\nEnglish\n\n• New F8 hotkey to stop Auto-Snipe along with its Auto Fish and Auto Craft. You can change it in Settings.\n• Unchecking Auto-Snipe’s Auto Fish stops it right away instead of waiting for the next server. Auto Craft, if still checked, keeps going alone."
 }
