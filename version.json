@@ -1,5 +1,5 @@
 {
-  "version": "6.3.7",
-  "url": "https://gist.githubusercontent.com/Bodysz/efe1759041155add12fa384a36962b41/raw/b4dea6760522ab2b80f55a52fe2a3017048242b8/Arctantique%20v6.3.7.zip",
-  "notes": "Français\n\n• Mise à jour de maintenance.\n\nEnglish\n\n• Maintenance update."
+  "version": "6.3.8",
+  "url": "https://gist.githubusercontent.com/Bodysz/842a80e48cea18fe5808e1bc56202925/raw/9a1cae1d7e22778a342448fd6553b8bec400f7b1/Arctantique%20v6.3.8.zip",
+  "notes": "Français\n\n• Onglet Collection pour les auras obtenues et recherchées, avec une estimation du Collected Stat.\n• Raccourcis réglables dans l’Auto-Snipe pour l’arrêter ou couper séparément sa pêche et son craft.\n• La pêche, le craft et le chalice se passent la main. Le respawn après la pêche ne relance plus Fish.\n• Auto-Snipe quitte les serveurs où le biome détecté porte un nom japonais.\n\nEnglish\n\n• Collection tab for owned and wanted auras, with an estimated Collected Stat.\n• Configurable Auto-Snipe shortcuts to stop it or turn off its fishing and crafting individually.\n• Fishing, crafting and the chalice take turns. Respawning after fishing no longer casts again.\n• Auto-Snipe leaves servers when the detected biome has a Japanese name."
 }
