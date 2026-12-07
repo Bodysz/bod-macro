@@ -1,5 +1,5 @@
 {
-  "version": "6.3.10",
-  "url": "https://gist.githubusercontent.com/Bodysz/842a80e48cea18fe5808e1bc56202925/raw/a13dc5194bfeba4c0fd793cf4412ce8619fb949b/Arctantique%20v6.3.10.zip",
-  "notes": "Français\n\n• Auto Fish attend 0,8 seconde de plus avant de fermer la fenêtre d’une prise.\n\nEnglish\n\n• Auto Fish waits an extra 0.8 seconds before closing the catch window."
+  "version": "6.3.11",
+  "url": "https://gist.githubusercontent.com/Bodysz/842a80e48cea18fe5808e1bc56202925/raw/8fec1c64ba4d0dcddd7838fb4aad30b439680890/Arctantique%20v6.3.11.zip",
+  "notes": "Français\n\n• Auto Fish garde le curseur en place pendant le mini-jeu et attend que la croix de la prise soit visible et stable avant de cliquer.\n\nEnglish\n\n• Auto Fish keeps the cursor still during the minigame and waits for the catch window’s X to appear and settle before clicking it."
 }
