@@ -1,5 +1,5 @@
 {
-  "version": "6.3.13",
-  "url": "https://gist.githubusercontent.com/Bodysz/8aac1702b60ac94ef54d07c1451ab756/raw/b10922318a2b5977b7ee02b0fcb18b35eead3cf9/Arctantique%20v6.3.13.zip",
-  "notes": "Français\n\n• La capture des raccourcis Auto-Snipe utilise la lettre de ton clavier, y compris en AZERTY.\n• Les touches simulées par les trajets sont ignorées lors de la lecture des raccourcis du Roblox visé.\n\nEnglish\n\n• Auto-Snipe captures shortcuts using the letter on your keyboard, including AZERTY layouts.\n• Shortcut detection in the targeted Roblox client ignores keystrokes simulated by route playback."
+  "version": "6.3.14",
+  "url": "https://gist.githubusercontent.com/Bodysz/8aac1702b60ac94ef54d07c1451ab756/raw/ca134a2090d7b78e18d37868e3c92e91039a82d0/Arctantique%20v6.3.14.zip",
+  "notes": "Français\n\n• Auto Fish dans Auto-Snipe peut passer chez le marchand après plusieurs lancers ratés et un blocage prolongé de la pêche.\n• Auto-Snipe vérifie le biome toutes les demi-secondes pour rejoindre plus vite le serveur suivant dans la file.\n• L’anti-AFK garde sa priorité jusqu’au prochain créneau libre entre deux actions.\n\nEnglish\n\n• Auto Fish in Auto-Snipe can try the merchant after several failed casts and a prolonged fishing stall.\n• Auto-Snipe checks the biome every half-second to join the next queued server sooner.\n• Anti-AFK keeps its place until the next free moment between actions."
 }
