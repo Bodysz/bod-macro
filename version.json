@@ -1,5 +1,5 @@
 {
-  "version": "6.3.15",
-  "url": "https://gist.githubusercontent.com/Bodysz/8aac1702b60ac94ef54d07c1451ab756/raw/3a5f350c446801f05e8fb2f85311e51dc83b8930/Arctantique%20v6.3.15.zip",
-  "notes": "Français\n\n• Le bouton Signaler un problème s’affiche en rouge sur une ligne entière, en bas à gauche.\n\nEnglish\n\n• Report a problem now has a full-width red button at the bottom of the sidebar."
+  "version": "6.4.0",
+  "url": "https://gist.githubusercontent.com/Bodysz/8aac1702b60ac94ef54d07c1451ab756/raw/88037dc18bbd903c34d49ae5f06e803041df586a/Arctantique%20v6.4.0.zip",
+  "notes": "Français\n\n• L’Auto-Snipe détecte les changements de biome dès que le journal Roblox est mis à jour.\n\nEnglish\n\n• Auto-Snipe detects biome changes as soon as the Roblox log is updated."
 }
