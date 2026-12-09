@@ -1,5 +1,5 @@
 {
-  "version": "6.4.1",
-  "url": "https://gist.githubusercontent.com/Bodysz/8aac1702b60ac94ef54d07c1451ab756/raw/a78e30325d2967b74e2682192a0bdd145214e1ce/Arctantique%20v6.4.1.zip",
-  "notes": "Français\n\n• Correction de la suppression des comptes Discord et du rattachement de leurs salons.\n\nEnglish\n\n• Fixed Discord account removal and watched channel assignment."
+  "version": "6.4.3",
+  "url": "https://gist.githubusercontent.com/Bodysz/8aac1702b60ac94ef54d07c1451ab756/raw/a3bc2a69cb939bcd40dadf61c0823580f58fadc1/Arctantique%20v6.4.3.zip",
+  "notes": "Français\n\n• L’onglet Automation utilise des cartes dépliantes. Le curseur Chalice règle le délai de la première offrande.\n• Les trois raccourcis Auto-Snipe basculent leur fonction depuis n’importe quelle fenêtre. Le point Windows suit l’état d’Auto-Snipe.\n• Auto Fish évite de réapparaître après un raté isolé.\n\nEnglish\n\n• Automation uses collapsible cards. The Chalice slider sets the delay before the first offering.\n• All three Auto-Snipe shortcuts toggle their feature from any window. The Windows taskbar indicator follows Auto-Snipe.\n• Auto Fish avoids respawning after a single miss."
 }
