@@ -1,5 +1,5 @@
 {
-  "version": "7.1.1",
-  "url": "https://gist.githubusercontent.com/Bodysz/f0a1491cdcaf002636c6e6df48a43111/raw/cd71797a90eb2a54054c0645d14edfb3e3c1ee3a/Arctantique%20v7.1.1.zip",
-  "notes": "Français\n\n• La fenêtre du mode arrière-plan laisse passer la souris et le clavier par défaut. F9 les bloque ou les rend, la touche se change dans Paramètres, Raccourcis clavier.\n\nEnglish\n\n• The background mode window lets the mouse and keyboard through by default. F9 locks or unlocks them, and the key can be changed in Settings, Keyboard shortcuts."
+  "version": "7.1.2",
+  "url": "https://gist.githubusercontent.com/Bodysz/6b73e84109080034ba5b1051904feb3f/raw/4d6a99eb559b458bb965a0e86daf68a7045b4f7e/Arctantique%20v7.1.2.zip",
+  "notes": "Français\n\n• Le trajet vers Stella a sa version sans VIP, choisie par le réglage VIP de la pêche.\n• Un trajet vers Stella qui n’ouvre pas l’atelier se refait aussitôt depuis la réapparition, et la discussion de Stella est fermée si E l’a ouverte.\n\nEnglish\n\n• The route to Stella has a non-VIP version, picked by the fishing VIP setting.\n• A route to Stella that does not open the workshop is walked again right away from the spawn, and Stella's talk is closed if E opened it."
 }
