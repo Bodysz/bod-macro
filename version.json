@@ -1,5 +1,5 @@
 {
-  "version": "7.2.1",
-  "url": "https://gist.githubusercontent.com/Bodysz/ea5097b7cefcaa51a2df914d71f715b0/raw/a8bba6df39a26bd52b7beded97d75b41a2e9712e/Arctantique%20v7.2.1.zip",
-  "notes": "Français\n\n• L’Auto-Snipe reconnaît de nouveau le bouton Play, devenu bleu avec la mise à jour du jeu. Sa couleur peut changer, la macro le retrouvera.\n\nEnglish\n\n• Auto-Snipe recognizes the Play button again, now blue since the game update. If its color changes again, the macro will still find it."
+  "version": "7.3",
+  "url": "https://gist.githubusercontent.com/Bodysz/21e30bebd42105d12b9a5d17502910e3/raw/8d2dda21e11e35d2eedde70c1d5f9e67c0fe71df/Arctantique%20v7.3.zip",
+  "notes": "Français\n\n• Panneau Discord. Contrôle la macro depuis tes messages privés Discord, avec des boutons et des menus, même quand tu n’es pas chez toi.\n• Main et Auto-Snipe s’y lancent, s’arrêtent et se règlent séparément. Tu peux aussi voir l’écran de Roblox, les stats et le journal.\n• Pour relier un PC, ouvre Comptes Discord, clique sur Lier à Discord et scanne le QR code avec ton téléphone.\n\nEnglish\n\n• Discord panel. Control the macro from your Discord direct messages, with buttons and menus, even when you are away.\n• Main and Auto-Snipe are started, stopped and set up separately there. You can also see the Roblox screen, the stats and the log.\n• To link a PC, open Discord Accounts, click Link to Discord and scan the QR code with your phone."
 }
