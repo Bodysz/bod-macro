@@ -1,5 +1,5 @@
 {
-  "version": "7.5",
-  "url": "https://gist.githubusercontent.com/Bodysz/7658b3af5cb35434aaf5289592721e0b/raw/dff275c1481bef47e3c5cb9483207bd9c0c926ea/Arctantique%20v7.5.zip",
-  "notes": "Français\n\n• Mode à deux sessions. Main et Auto-Snipe peuvent utiliser chacun leur Roblox depuis une seule fenêtre.\n• Le mode arrière-plan attend la fermeture de l’ancienne session enfant et retente la connexion si elle échoue.\n• Paramètres par rubrique, transitions plus stables et sons de l’interface désactivés par défaut.\n• Typographie harmonisée et nouvelle icône Stats.\n\nEnglish\n\n• Two-session mode. Main and Auto-Snipe can each use their own Roblox client from a single window.\n• Background mode waits for the previous child session to close and retries if the connection fails.\n• Settings grouped by section, steadier transitions, and interface sounds off by default.\n• Consistent typography and a new Stats icon."
+  "version": "7.5.1",
+  "url": "https://gist.githubusercontent.com/Bodysz/952869b733ae41b7f7f4b15757086d4b/raw/3b2fb27e805359949c677ca2989ffd852d6348fe/Arctantique%20v7.5.1.zip",
+  "notes": "Français\n\n• Correctif de stabilité du suivi des statistiques.\n\nEnglish\n\n• Stability fix for statistics tracking."
 }
