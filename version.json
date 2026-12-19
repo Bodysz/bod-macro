@@ -1,5 +1,5 @@
 {
-  "version": "7.5.4",
-  "url": "https://gist.githubusercontent.com/Bodysz/7687ec80825a5d340185dd96a8742a95/raw/c59e1f81175c4896060df647ade909e36ff2d822/Arctantique%20v7.5.4.zip",
-  "notes": "Français\n\n• Nouveau marchand Jester dans l’Auto-Snipe. La macro le rejoint et achète ses objets toute seule.\n• Pêche automatique plus solide quand le jeu bugue. Si une fenêtre de prise reste coincée à l’écran, la macro la ferme et repart au lieu de bloquer.\n• Quelques corrections.\n\nEnglish\n\n• New Jester merchant in the Auto-Snipe. The macro reaches him and buys his items on its own.\n• Auto fishing holds up better when the game glitches. If a catch window gets stuck on screen, the macro closes it and carries on instead of stalling.\n• A few fixes."
+  "version": "7.5.5",
+  "url": "https://gist.githubusercontent.com/Bodysz/88403e7e1c8bb743e3c1ae14003381df/raw/334092cb96af79f1104c622f3d23e83fdc2bbda7/Arctantique%20v7.5.5.zip",
+  "notes": "Français\n\n• Auto Fish, la fenêtre Fish Caught qui restait coincée au milieu de l’écran se ferme maintenant pour de bon. Le correctif de la 7.5.4 ne la reconnaissait pas.\n• Cette fenêtre cachait aussi le Grail. Elle est fermée avant chaque trajet, l’offrande ne rate plus à cause d’elle.\n\nEnglish\n\n• Auto Fish, the Fish Caught window that got stuck in the middle of the screen is now closed for good. The 7.5.4 fix did not recognize it.\n• That window also hid the Grail. It is closed before each route, so the offering no longer fails because of it."
 }
