@@ -1,5 +1,5 @@
 {
-  "version": "7.5.6",
-  "url": "https://gist.githubusercontent.com/Bodysz/cb2d9ebbdfa841845cf167e459e54739/raw/fea46b3cb54dfb839fa3d376773e9ea89930f5b7/Arctantique%20v7.5.6.zip",
-  "notes": "Français\n\n• Quelques corrections.\n\nEnglish\n\n• A few fixes."
+  "version": "7.5.7",
+  "url": "https://gist.githubusercontent.com/Bodysz/350d727c029b2a204374d7397591ad95/raw/1a2f757851678ae05bba8af47bd917cad2e180ac/Arctantique%20v7.5.7.zip",
+  "notes": "Français\n\n• Panneau Discord, les boutons se mettent à jour tout de suite et les détails toutes les 5 minutes. Le panneau reste disponible toute la journée.\n\nEnglish\n\n• Discord panel, buttons update right away and details every 5 minutes. The panel stays available all day."
 }
