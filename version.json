@@ -1,5 +1,5 @@
 {
-  "version": "7.5.7",
-  "url": "https://gist.githubusercontent.com/Bodysz/350d727c029b2a204374d7397591ad95/raw/1a2f757851678ae05bba8af47bd917cad2e180ac/Arctantique%20v7.5.7.zip",
-  "notes": "Français\n\n• Panneau Discord, les boutons se mettent à jour tout de suite et les détails toutes les 5 minutes. Le panneau reste disponible toute la journée.\n\nEnglish\n\n• Discord panel, buttons update right away and details every 5 minutes. The panel stays available all day."
+  "version": "7.5.8",
+  "url": "https://gist.githubusercontent.com/Bodysz/37d5b7cfae69ffa3184467927001ea45/raw/6683b57ebbd6bd4333939538a5e94756855f9602/Arctantique%20v7.5.8.zip",
+  "notes": "Français\n\n• Près de 400 tailles d’écran en plus, jusqu’au 4K et au 5K, et une fenêtre arrondie d’un ou deux pixels par Windows est reconnue.\n• Mode arrière-plan, la fenêtre ne déplace plus ta souris quand la macro clique dans la session.\n• Auto Fish, jamais de clic sur Equip ou Delete d’une aura qui vient d’être tirée.\n• Strange Controller et Biome Randomizer attendent 20 min 30 après un Biome Selector au lieu d’être gaspillés.\n• Quêtes, les tâches Discover sont reconnues.\n\nEnglish\n\n• Nearly 400 more screen sizes, up to 4K and 5K, and a window rounded by a pixel or two by Windows is recognized.\n• Background mode, the window no longer moves your mouse when the macro clicks in the session.\n• Auto Fish, never a click on Equip or Delete of an aura you just rolled.\n• Strange Controller and Biome Randomizer wait 20 min 30 after a Biome Selector instead of being wasted.\n• Quests, Discover tasks are recognized."
 }
