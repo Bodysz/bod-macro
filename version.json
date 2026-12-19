@@ -1,5 +1,5 @@
 {
-  "version": "7.5.3",
-  "url": "https://gist.githubusercontent.com/Bodysz/c1251bcc1483934f7b0168ec8889b365/raw/056c7a8aff93f7826a1a14f8c8359541a29d2b1a/Arctantique%20v7.5.3.zip",
-  "notes": "Français\n\n• Webhooks, nouvelles images pour chaque biome.\n• Auras mieux retirées. La macro attend que le jeu réagisse et reclique jusqu’à ce qu’aucune aura ne soit portée. Une aura obtenue en pêchant est aussi retirée.\n• Récompenses quotidiennes, quand l’Auto Fish tombe sur la fenêtre, la récompense est prise au lieu d’être fermée.\n\nEnglish\n\n• Webhooks, new pictures for every biome.\n• Auras are removed more reliably. The macro waits for the game to react and clicks again until no aura is worn. An aura obtained while fishing is removed too.\n• Daily rewards, when Auto Fish finds the window, the reward is claimed instead of the window being closed."
+  "version": "7.5.4",
+  "url": "https://gist.githubusercontent.com/Bodysz/7687ec80825a5d340185dd96a8742a95/raw/c59e1f81175c4896060df647ade909e36ff2d822/Arctantique%20v7.5.4.zip",
+  "notes": "Français\n\n• Nouveau marchand Jester dans l’Auto-Snipe. La macro le rejoint et achète ses objets toute seule.\n• Pêche automatique plus solide quand le jeu bugue. Si une fenêtre de prise reste coincée à l’écran, la macro la ferme et repart au lieu de bloquer.\n• Quelques corrections.\n\nEnglish\n\n• New Jester merchant in the Auto-Snipe. The macro reaches him and buys his items on its own.\n• Auto fishing holds up better when the game glitches. If a catch window gets stuck on screen, the macro closes it and carries on instead of stalling.\n• A few fixes."
 }
