@@ -1,5 +1,5 @@
 {
-  "version": "7.5.9",
-  "url": "https://gist.githubusercontent.com/Bodysz/37d5b7cfae69ffa3184467927001ea45/raw/30f4e0c28c1abbfed43ee219fa3e4b92a4e489e2/Arctantique%20v7.5.9.zip",
-  "notes": "Français\n\n• Corrections\n\nEnglish\n\n• Fixed some issue"
+  "version": "7.5.11",
+  "url": "https://gist.githubusercontent.com/Bodysz/a12d09b83ff2cfe7fe4594d90abcbf75/raw/2154dacf288afa97150ea8a87413086fce372d01/Arctantique%20v7.5.11.zip",
+  "notes": "Français\n\n• Cyberspace dans l’Auto-Snipe et priorité Singularity.\n• Get Link dans le Sniper, avec délais réglables.\n• Corrections du dashboard Discord et de la liaison de compte.\n\nEnglish\n\n• Cyberspace in Auto-Snipe and Singularity priority.\n• Get Link in Sniper with adjustable delays.\n• Discord dashboard and account linking fixes."
 }
