@@ -1,5 +1,5 @@
 {
-  "version": "7.5.12",
-  "url": "https://gist.githubusercontent.com/Bodysz/b1b6a6c64eef73cdf955e03ab2bd4917/raw/9a3c398d4e002bdc96f55dc89aa066d86c3cb6bf/Arctantique%20v7.5.12.zip",
-  "notes": "Français\n\n• Corrections des priorités de biomes et des délais Get Link.\n\nEnglish\n\n• Biome priority and Get Link delay fixes."
+  "version": "7.6.0",
+  "url": "https://gist.githubusercontent.com/Bodysz/663324c554ddd2f32c270a8fa7b7ada2/raw/5b293cca3d7e63b7a98edd0cdd0bbe6668326c67/Arctantique%20v7.6.0.zip",
+  "notes": "Français\n\n• Corrections des raccourcis des macros et du formulaire de report.\n\nEnglish\n\n• Macro shortcut and report form fixes."
 }
