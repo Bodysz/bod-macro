@@ -1,5 +1,5 @@
 {
-  "version": "7.6.0",
-  "url": "https://gist.githubusercontent.com/Bodysz/663324c554ddd2f32c270a8fa7b7ada2/raw/5b293cca3d7e63b7a98edd0cdd0bbe6668326c67/Arctantique%20v7.6.0.zip",
-  "notes": "Français\n\n• Corrections des raccourcis des macros et du formulaire de report.\n\nEnglish\n\n• Macro shortcut and report form fixes."
+  "version": "7.6.1",
+  "url": "https://gist.githubusercontent.com/Bodysz/bb4e91c26a7f5ef6d6c031b143043a6c/raw/46b3a9451d647f3f59850b056eda9982eaad0e74/Arctantique%20v7.6.1.zip",
+  "notes": "Français\n\n• Webhook, le pied du message affiche seulement la version.\n• Auto-Snipe, les salons sont mieux espacés.\n\nEnglish\n\n• Webhook, the message footer shows only the version.\n• Auto-Snipe, better channel spacing."
 }
