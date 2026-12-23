@@ -1,5 +1,5 @@
 {
-  "version": "7.6.3",
-  "url": "https://gist.githubusercontent.com/Bodysz/a4037e9f3eb3c00a0300592a48491bc3/raw/e4edf3ca3d8ffbc196f26a660d9bd7b0d0a0b679/Arctantique%20v7.6.3.zip",
-  "notes": "Français\n\n• Get Link, le délai s’active et se règle salon par salon, dans l’Auto-Snipe comme dans le Sniper. Le réglage commun disparaît et chaque salon garde son choix actuel.\n• Brider en arrière-plan ne ralentit plus le Roblox de l’Auto-Snipe quand il tourne dans sa propre session.\n• Quand Get Link ne donne aucun lien, les logs notent ce que le bot a répondu.\n• Des caractères mal affichés dans l’interface sont corrigés.\n\nEnglish\n\n• Get Link, the delay is turned on and set per channel, in the Auto-Snipe and in the Sniper. The shared setting is gone and each channel keeps its current choice.\n• Throttle in background no longer slows down the Auto-Snipe Roblox when it runs in its own session.\n• When Get Link gives no link, the logs note what the bot answered.\n• Broken characters in the interface are fixed."
+  "version": "7.6.4",
+  "url": "https://gist.githubusercontent.com/Bodysz/dfe3b3464db7abcf10bd51448947d3c5/raw/b8ba7334b50d9b2467f3fa5eceba3e148b6634c3/Arctantique%20v7.6.4.zip",
+  "notes": "Français\n\n• Interface, plus de halo bleu autour des interrupteurs et des cases cochées. Ils suivent la couleur choisie.\n\nEnglish\n\n• Interface, no more blue glow around toggles and checked boxes. They follow the chosen color."
 }
