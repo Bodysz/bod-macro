@@ -1,5 +1,5 @@
 {
-  "version": "7.6.1",
-  "url": "https://gist.githubusercontent.com/Bodysz/bb4e91c26a7f5ef6d6c031b143043a6c/raw/46b3a9451d647f3f59850b056eda9982eaad0e74/Arctantique%20v7.6.1.zip",
-  "notes": "Français\n\n• Webhook, le pied du message affiche seulement la version.\n• Auto-Snipe, les salons sont mieux espacés.\n\nEnglish\n\n• Webhook, the message footer shows only the version.\n• Auto-Snipe, better channel spacing."
+  "version": "7.6.2",
+  "url": "https://gist.githubusercontent.com/Bodysz/9825fa831369ed97d5cb9f9b303a4981/raw/561fce5408332b458756f9f52cc13aaa6acea8ac/Arctantique%20v7.6.2.zip",
+  "notes": "Français\n\n• Le champ de quantité est vidé puis relu avant chaque potion, Strange Controller, Biome Randomizer et achat aux marchands. Avec un mauvais nombre, rien n’est utilisé.\n• Cyberspace, une Warp Potion n’est plus reprise tant que la précédente peut encore agir.\n• La récompense quotidienne automatique du Main reste activée au redémarrage de la macro.\n• Auto Craft, un trajet raté vers Stella laisse une image et sa raison dans les logs.\n• Auto Fish, une fenêtre du jeu restée ouverte (Aura Storage, Daily Shop) est fermée avant les trajets et quand la ligne ne part pas.\n\nEnglish\n\n• The amount box is cleared and read again before every potion, Strange Controller, Biome Randomizer and merchant purchase. With a wrong number, nothing is used.\n• Cyberspace, no new Warp Potion while the previous one may still be running.\n• Main automatic daily reward stays on after restarting the macro.\n• Auto Craft, a missed route to Stella leaves an image and its reason in the logs.\n• Auto Fish, a game window left open (Aura Storage, Daily Shop) is closed before routes and when the line does not go out."
 }
