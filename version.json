@@ -1,5 +1,5 @@
 {
-  "version": "7.6.4",
-  "url": "https://gist.githubusercontent.com/Bodysz/dfe3b3464db7abcf10bd51448947d3c5/raw/b8ba7334b50d9b2467f3fa5eceba3e148b6634c3/Arctantique%20v7.6.4.zip",
-  "notes": "Français\n\n• Interface, plus de halo bleu autour des interrupteurs et des cases cochées. Ils suivent la couleur choisie.\n\nEnglish\n\n• Interface, no more blue glow around toggles and checked boxes. They follow the chosen color."
+  "version": "7.6.5",
+  "url": "https://gist.githubusercontent.com/Bodysz/7c7173ed430770c7f2ade2b15dc8598b/raw/42e88ea8a594f0c6ebf4c26da5b0520e5cebd04b/Arctantique%20v7.6.5.zip",
+  "notes": "Français\n\n• Récompense quotidienne, l’Auto-Snipe la prend en arrivant sur un serveur, avant de lancer l’Auto Fish. Non prise, sa fenêtre revenait à chaque respawn et bloquait la vente des poissons.\n• Récompense quotidienne, la macro et l’Auto Fish ne se bloquent plus quand les deux veulent la souris.\n• Récompense quotidienne, un bouton Claim mal lu est cliqué quand même, et les logs notent ce qui a été lu.\n\nEnglish\n\n• Daily reward, the Auto-Snipe claims it when it lands on a server, before starting Auto Fish. Left unclaimed, its window came back on every respawn and blocked fish selling.\n• Daily reward, the macro and Auto Fish no longer block each other when both want the mouse.\n• Daily reward, a Claim button that can’t be read is clicked anyway, and the logs note what was read."
 }
