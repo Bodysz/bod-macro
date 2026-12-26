@@ -1,5 +1,5 @@
 {
-  "version": "7.6.7",
-  "url": "https://gist.githubusercontent.com/Bodysz/1c743880e74216b3e584633a27ac0826/raw/909ec48109c91fd83ce59c9d061411fe6279eee2/Arctantique%20v7.6.7.zip",
-  "notes": "Français\n\n• Auto-Snipe, Singularity a son propre onglet dans Salons. Le biome et le délai Get Link se règlent salon par salon.\n• Auto-Snipe, un message de fin qui ne nomme pas le biome est maintenant pris en compte dans un salon dédié à ce biome.\n\nEnglish\n\n• Auto-Snipe, Singularity has its own tab in Channels. The biome and the Get Link delay are set channel by channel.\n• Auto-Snipe, an end message that does not name the biome is now taken into account in a channel dedicated to that biome."
+  "version": "7.6.8",
+  "url": "https://gist.githubusercontent.com/Bodysz/e12d9dc655bf667bcdcbbf8ddb916803/raw/b0fc390400d53e5f545017f7d6c04168770e67bd/Arctantique%20v7.6.8.zip",
+  "notes": "Français\n\n• Si la fenêtre ne s’ouvre pas, le message dit maintenant pourquoi et quoi faire, en français ou en anglais.\n• Les logs notent quand Windows refuse de débloquer les fichiers téléchargés.\n\nEnglish\n\n• If the window does not open, the message now says why and what to do, in French or in English.\n• The logs note when Windows refuses to unblock the downloaded files."
 }
