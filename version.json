@@ -1,5 +1,5 @@
 {
-  "version": "7.6.8",
-  "url": "https://gist.githubusercontent.com/Bodysz/e12d9dc655bf667bcdcbbf8ddb916803/raw/b0fc390400d53e5f545017f7d6c04168770e67bd/Arctantique%20v7.6.8.zip",
-  "notes": "Français\n\n• Si la fenêtre ne s’ouvre pas, le message dit maintenant pourquoi et quoi faire, en français ou en anglais.\n• Les logs notent quand Windows refuse de débloquer les fichiers téléchargés.\n\nEnglish\n\n• If the window does not open, the message now says why and what to do, in French or in English.\n• The logs note when Windows refuses to unblock the downloaded files."
+  "version": "7.6.9",
+  "url": "https://gist.githubusercontent.com/Bodysz/a07041753e6091f608a928a2aae19260/raw/ac4a8301c2efbf91decc1293b80af91e7eb5645d/Arctantique%20v7.6.9.zip",
+  "notes": "Français\n\n• Auto Craft, le passage chez Stella pendant la pêche peut être espacé jusqu’à 1 heure. Avant, le maximum était de 22 minutes.\n• Panneau Discord, ce délai va aussi jusqu’à 60 minutes.\n\nEnglish\n\n• Auto Craft, visits to Stella while fishing can be up to 1 hour apart. Before, the maximum was 22 minutes.\n• Discord panel, this delay also goes up to 60 minutes."
 }
